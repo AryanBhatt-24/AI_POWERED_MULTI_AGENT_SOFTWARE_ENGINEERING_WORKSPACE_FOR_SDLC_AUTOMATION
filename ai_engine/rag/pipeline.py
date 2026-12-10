@@ -1,5 +1,5 @@
-from ai_engine.rag.ingestion import ingest_document
-from ai_engine.rag.retriever import retrieve_documents
+from rag.ingestion import ingest_document
+from rag.retriever import retrieve_documents
 
 def ingest_project_document(file_path: str, project_id: str) -> int:
     return ingest_document(file_path, project_id)

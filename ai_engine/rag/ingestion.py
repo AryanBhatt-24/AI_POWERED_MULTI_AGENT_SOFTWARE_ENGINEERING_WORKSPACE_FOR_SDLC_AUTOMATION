@@ -1,6 +1,6 @@
-from ai_engine.rag.loaders import load_document
-from ai_engine.rag.chunking import split_documents
-from ai_engine.rag.vector_store import vector_store
+from rag.loaders import load_document
+from rag.chunking import split_documents
+from rag.vector_store import vector_store
 
 def ingest_document(file_path: str, project_id: str) -> int:
     documents = load_document(file_path)

@@ -1,7 +1,6 @@
-
+import shutil
 import subprocess
 from pathlib import Path
-
 
 def generate_diagram(
     diagram_source: str,
@@ -31,7 +30,8 @@ def generate_diagram(
     image_file = output_file.with_suffix(".png")
 
     command = [
-        "npx",
+        # On Windows the executable is npx.cmd, so resolve its full path.
+        shutil.which("npx") or "npx",
         "--no-install",
         "mmdc",
         "-i",

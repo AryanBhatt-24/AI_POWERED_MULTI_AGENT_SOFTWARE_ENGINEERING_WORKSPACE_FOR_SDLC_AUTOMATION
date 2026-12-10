@@ -3,7 +3,7 @@ from agents.requirement_agent.agent import analyze_requirements
 from agents.architecture_agent.agent import design_architecture
 from agents.testing_agent.agent import generate_test_plan
 from agents.documentation_agent.agent import generate_documentation
-from ai_engine.rag.pipeline import retrieve_project_context
+from rag.pipeline import retrieve_project_context
 
 def requirement_node(state: State):
     project_id = state["project_id"]
@@ -125,7 +125,7 @@ def testing_node(state: State):
 
     return {
         "test_plan": result.model_dump(),
-        "current_stage": "testing",
+        "current_stage": "test_plan",
         "review_decision": None,
         "review_feedback": None
     }

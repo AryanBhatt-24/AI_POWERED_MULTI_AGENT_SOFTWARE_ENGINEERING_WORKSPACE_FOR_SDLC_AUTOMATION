@@ -28,6 +28,9 @@ config = {
 
 result = workflow.invoke(initial_state, config=config)
 
+print("\nWorkflow execution started...")
+print("Current result:", result)
+
 while "__interrupt__" in result:
     interrupt_info = result["__interrupt__"][0].value
 
@@ -54,3 +57,6 @@ while "__interrupt__" in result:
         ),
         config=config
     )
+
+print("\n========== WORKFLOW COMPLETED ==========")
+print(result)

@@ -275,12 +275,9 @@ def attach_diagrams_to_sections(
                 "Every document section must have a valid title."
             )
 
-        if section_title in section_map:
-            raise ValueError(
-                f"Duplicate document section: '{section_title}'."
-            )
-
-        section_map[section_title] = section
+        # A section can have several content blocks; the diagram
+        # is attached to the first block of that section.
+        section_map.setdefault(section_title, section)
 
     prepared_diagrams = set()
     output_root = Path(output_dir)

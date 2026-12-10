@@ -1,6 +1,6 @@
 from pathlib import Path
 from langchain_chroma import Chroma
-from ai_engine.rag.embeddings import embeddings
+from rag.embeddings import embeddings
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 

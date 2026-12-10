@@ -1,4 +1,4 @@
-from ai_engine.rag.vector_store import vector_store
+from rag.vector_store import vector_store
 
 def retrieve_documents(query: str, project_id: str, k: int = 4):
     results = vector_store.similarity_search(
@@ -8,4 +8,3 @@ def retrieve_documents(query: str, project_id: str, k: int = 4):
     )
 
     return results
-    
