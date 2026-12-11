@@ -22,3 +22,7 @@ langchain-chroma
 
 # Report Lab 
 reportlab
+
+fastapi
+uvicorn
+python-multipart
